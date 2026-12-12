@@ -16,7 +16,7 @@ answered. The posts' addresses are in `POSTS.json`.
 
 - `makefun-vulture-rug-costume` — https://x.com/noverina_dwi/status/2131607841224229131
 - `makefun-mural-firework-nectar` — https://x.com/noverina_dwi/status/2131608084321804783
-- `makefun-cider-kettle-cobalt` — https://x.com/noverina_dwi/status/2131608420881248763
+- `makefun-giraffe-skylark-yogurt` — https://x.com/noverina_dwi/status/2131610348662964228
 - `makefun-nutmeg-balcony-wizard` — https://x.com/noverina_dwi/status/2131608699190038602
 
 `main.ts` (Node 22, standard library only) copies `POSTS.json` to the
